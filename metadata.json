@@ -1,0 +1,6 @@
+{
+  "name": "Penyetan Jukut",
+  "description": "Website pemesanan makanan siap ambil (pickup) Penyetan Jukut — Sekali coba dijamin bikin nagih.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
